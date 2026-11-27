@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VK Restaurant | Good Food. Unforgettable Moments.</title>
+<meta name="description" content="VK Restaurant - signature dishes, biryani, desserts and more. Demo website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="nav" id="nav">
+  <a href="#home" class="logo">VK<span>Restaurant</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  <nav class="links" id="links">
+    <a href="#home">Home</a><a href="#menu">Menu</a><a href="#story">Our Story</a>
+    <a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    <a href="#reserve" class="btn btn-sm">Order Now</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1><span>Good food.</span><span>Unforgettable</span><span>moments.</span></h1>
+    <p>Discover flavours crafted with passion, served with creativity.</p>
+    <div class="row">
+      <a href="#menu" class="btn">Explore Menu</a>
+      <a href="#reserve" class="btn btn-ghost">Order Your Meal</a>
+    </div>
+  </div>
+  <div class="stage" id="stage">
+    <div class="glow"></div>
+    <div class="ring r1" data-depth="10"></div>
+    <div class="ring r2" data-depth="20"></div>
+    <div class="plate" data-depth="40">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=80" alt="Signature dish at VK Restaurant">
+    </div>
+    <img class="float f1" data-depth="70" src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=300&q=80" alt="">
+    <img class="float f2" data-depth="90" src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300&q=80" alt="">
+    <img class="float f3" data-depth="60" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=300&q=80" alt="">
+    <span class="chip" data-depth="100">Fresh daily</span>
+  </div>
+</section>
+
+<!-- SIGNATURE -->
+<section class="sec" id="signature">
+  <div class="head reveal"><h2>Signature dishes</h2><p>Six plates our regulars order again and again.</p></div>
+  <div class="grid3" id="sigGrid"></div>
+</section>
+
+<!-- MENU -->
+<section class="sec dark" id="menu">
+  <div class="head reveal"><h2>The full menu</h2><p>Pick a category, build your order.</p></div>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="grid4" id="menuGrid"></div>
+  <p class="order-bar" id="orderBar" hidden></p>
+</section>
+
+<!-- STORY -->
+<section class="sec story" id="story">
+  <div class="frame reveal" id="frame">
+    <img class="a" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="VK Restaurant dining room">
+    <img class="b" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Chef plating a dish">
+  </div>
+  <div class="reveal">
+    <h2>Cooked slowly. Served warmly.</h2>
+    <p>VK Restaurant began as a family kitchen with one rule: cook it the way you would for people you love. Today we still grind our own masalas, slow-cook our biryani on dum, and plate every dish by hand.</p>
+    <p>Come for the food. Stay because it feels like home.</p>
+    <div class="stats">
+      <div><b data-count="12">0</b><small>Years cooking</small></div>
+      <div><b data-count="60">0</b><small>Dishes on the menu</small></div>
+      <div><b data-count="25000">0</b><small>Happy guests</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section class="offer reveal" id="offer">
+  <img class="float" src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=700&q=80" alt="Biryani feast">
+  <div class="offer-card">
+    <h2>The Weekend Feast</h2>
+    <p>Get 20% off on selected signature dishes, every Saturday and Sunday.</p>
+    <a href="#reserve" class="btn">Order the Feast</a>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec" id="gallery">
+  <div class="head reveal"><h2>From our kitchen</h2><p>A few plates, fresh off the pass.</p></div>
+  <div class="gallery" id="galleryGrid"></div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec dark">
+  <div class="head reveal"><h2>What guests say</h2></div>
+  <div class="grid3" id="reviews"></div>
+</section>
+
+<!-- RESERVATION -->
+<section class="sec reserve" id="reserve">
+  <div class="head reveal"><h2>Reserve a table</h2><p>Demo form: it does not send real bookings.</p></div>
+  <form id="resForm" class="form reveal" novalidate>
+    <label>Name<input name="name" type="text" autocomplete="name"><em></em></label>
+    <label>Phone<input name="phone" type="tel" inputmode="numeric" placeholder="10-digit mobile number"><em></em></label>
+    <label>Date<input name="date" type="date"><em></em></label>
+    <label>Time<input name="time" type="time"><em></em></label>
+    <label>Guests<input name="guests" type="number" min="1" max="20" value="2"><em></em></label>
+    <button class="btn" type="submit">Reserve table</button>
+    <p class="ok" id="ok" role="status" hidden></p>
+  </form>
+</section>
+
+<!-- CONTACT -->
+<section class="sec contact" id="contact">
+  <div class="reveal">
+    <h2>Find us</h2>
+    <p>[Restaurant address, City, State, PIN]</p>
+    <p>+91 00000 00000</p>
+    <p>Open daily, 11:00 AM to 11:00 PM</p>
+    <a class="btn wa" id="wa" href="https://wa.me/910000000000?text=Hi%20VK%20Restaurant%2C%20I%27d%20like%20to%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+  </div>
+  <div class="map reveal" role="img" aria-label="Map placeholder"><span>Map placeholder<br><small>Embed your Google Map here</small></span></div>
+</section>
+</main>
+
+<footer class="foot">
+  <a href="#home" class="logo">VK<span>Restaurant</span></a>
+  <nav><a href="#home">Home</a><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#" aria-label="Instagram">Instagram</a><a href="#" aria-label="Facebook">Facebook</a><a href="#" aria-label="YouTube">YouTube</a></nav>
+  <small>&copy; <span id="yr"></span> VK Restaurant. Demo website.</small>
+</footer>
+
+<button class="totop" id="totop" aria-label="Back to top">&uarr;</button>
+<script src="script.js"></script>
+</body>
+</html>
